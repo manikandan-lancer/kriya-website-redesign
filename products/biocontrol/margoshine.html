@@ -38,7 +38,7 @@
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
       gap:30px;
-      max-width:800px;
+      max-width:1200px;
       margin:0 auto;
       padding:0 40px;
     }
@@ -69,7 +69,7 @@
       color:#555;
       line-height:1.5;
       margin-bottom:15px;
-      flex-grow:1; /* keeps equal card height */
+      flex-grow:1; /* ensures cards stay equal height */
     }
     .view-btn{
       background:var(--green);
@@ -97,11 +97,6 @@
     th,td{border:1px solid #e0e0e0;padding:10px;text-align:center;}
     th{background:#f8f8f8;color:var(--dark-green);}
     td{color:#333;}
-
-    /* Footer */
-    footer{background:#2A4E35;color:#fff;text-align:center;padding:25px 15px;font-size:.9rem;}
-    footer a{color:#fff;margin:0 8px;text-decoration:none;transition:.3s;}
-    footer a:hover{color:var(--orange);}
   </style>
 </head>
 
@@ -225,7 +220,14 @@
       <img src="/assets/img/margoShine-bottle.png" alt="Margoshine 70%">
       <h4>Margoshine 70%</h4>
       <p>High-strength cold-pressed neem oil for broad-spectrum insect control and plant health improvement.</p>
-      <a href="../../docs/Margoshine-70.pdf" target="_blank" class="view-btn">Download Product Sheet</a>
+      <a href="../../docs/Margoshine-70.pdf" download class="view-btn">Download Product Sheet</a>
+    </div>
+
+    <div class="product-card">
+      <img src="/assets/img/Margo Rix-bottle.png" alt="Margoshine 70%">
+      <h4>Margo Rix 35%</h4>
+      <p>High-strength cold-pressed neem oil for broad-spectrum insect control and plant health improvement.</p>
+      <a href="../../docs/Margoshine-70.pdf" download class="view-btn">Download Product Sheet</a>
     </div>
   </div>
 
